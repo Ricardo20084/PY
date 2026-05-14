@@ -1,0 +1,11 @@
+{
+    "usuario_teste": {
+        "senha": "123",
+        "playlists": {
+            "Favoritos": [
+                "1",
+                "4"
+            ]
+        }
+    }
+}

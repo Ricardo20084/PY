@@ -1,0 +1,42 @@
+{
+    "1": {
+        "nome": "A Origem",
+        "diretor": "Christopher Nolan",
+        "ano": 2010,
+        "genero": "Ficção",
+        "curtidas": 15,
+        "link": "https://www.youtube.com/watch?v=R_VX0z01uXQ"
+    },
+    "2": {
+        "nome": "O Senhor dos Anéis",
+        "diretor": "Peter Jackson",
+        "ano": 2001,
+        "genero": "Fantasia",
+        "curtidas": 30,
+        "link": "https://www.youtube.com/watch?v=V75dMMIW2B4"
+    },
+    "3": {
+        "nome": "Breaking Bad",
+        "diretor": "Vince Gilligan",
+        "ano": 2008,
+        "genero": "Série/Drama",
+        "curtidas": 45,
+        "link": "https://www.youtube.com/watch?v=HhesaQXLuRY"
+    },
+    "4": {
+        "nome": "Matrix",
+        "diretor": "Wachowskis",
+        "ano": 1999,
+        "genero": "Ficção",
+        "curtidas": 50,
+        "link": "https://www.youtube.com/watch?v=vKQi3bBA1y8"
+    },
+    "5": {
+        "nome": "Interstellar",
+        "diretor": "Christopher Nolan",
+        "ano": 2014,
+        "genero": "Ficção",
+        "curtidas": 80,
+        "link": "https://www.youtube.com/watch?v=zSWdZVtXT7E"
+    }
+}
